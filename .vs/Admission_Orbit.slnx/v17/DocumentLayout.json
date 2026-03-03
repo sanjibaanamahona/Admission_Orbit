@@ -1,0 +1,1430 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\deleteuseraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\deleteuseraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|c:\\users\\lenovo\\downloads\\admission_orbit 2\\admission_orbit\\admission_orbit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adduni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adduni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\admindelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\admindelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form38.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form38.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form38.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form38.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminpublicprivate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminpublicprivate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form16.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form16.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form16.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form16.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form29.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form29.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form28.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form28.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form27.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form27.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form26.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form26.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form25.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form25.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form24.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form24.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form23.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form23.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form21.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form21.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\sortbydist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\sortbydist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\sortbydist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\sortbydist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\sortbydeadline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\sortbydeadline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\sortbyadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\sortbyadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\apply.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\apply.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\apply.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\apply.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\sortbydeadline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\sortbydeadline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\sortbyadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\sortbyadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\rajshahi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\rajshahi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\rajshahi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\rajshahi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\mist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\mist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\mist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\mist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\ju.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\ju.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\ju.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\ju.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\gst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\gst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\gst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\gst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form21.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form21.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\emailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\emailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\editpublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\editpublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\editpublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\editpublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\du.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\du.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\du.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\du.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\addprivateuni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\addprivateuni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\addprivateuni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\addprivateuni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adduni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adduni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminprivatedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminprivatedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\admindelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\admindelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminprivatedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminprivatedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminprivatedelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminprivatedelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminprivatedelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminprivatedelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminprivatemodify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminprivatemodify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminprivatemodify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminprivatemodify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminprivateview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminprivateview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminprivateview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminprivateview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminpublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminpublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminpublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminpublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\adminpublicprivate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\adminpublicprivate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\allinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\allinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\allinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\allinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\deleteuseraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\deleteuseraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\cu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\cu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\cu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\cu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\ckruet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\ckruet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\ckruet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\ckruet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\bup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\bup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\bup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\bup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\buet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\buet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\buet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\buet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\admission_orbit\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5304FF48-BE68-40AD-B4E2-D4008A124DBF}|Admission_Orbit\\Admission_Orbit.csproj|solutionrelative:admission_orbit\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form38.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form38.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form38.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form38.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form38.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAWwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:57:35.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddUni.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AddUni.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AddUni.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AddUni.cs",
+              "RelativeToolTip": "Admission_Orbit\\AddUni.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:23:35.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminPublicPrivate.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPublicPrivate.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPublicPrivate.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPublicPrivate.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\AdminPublicPrivate.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:03.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form27.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form27.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form27.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form27.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form27.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:35:07.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Program.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Program.cs",
+              "RelativeToolTip": "Admission_Orbit\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:26:10.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form3.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form3.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form3.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:13:50.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form26.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form26.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form26.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form26.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form26.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:35:04.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeleteUserAccount.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\DeleteUserAccount.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\DeleteUserAccount.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\DeleteUserAccount.cs",
+              "RelativeToolTip": "Admission_Orbit\\DeleteUserAccount.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIAwwBUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:20:44.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form24.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form24.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form24.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form24.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form24.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:35:01.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form19.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form19.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form19.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form19.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form19.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAWwHQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:47:26.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminDelete.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminDelete.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminDelete.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminDelete.cs",
+              "RelativeToolTip": "Admission_Orbit\\AdminDelete.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwDUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:23:09.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form38.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form38.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form38.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form38.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form38.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:34:02.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form19.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form19.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form19.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form19.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form19.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:34:14.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form25.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form25.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form25.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form25.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form25.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:35:03.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form28.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form28.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form28.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form28.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form28.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:35:09.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form29.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form29.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form29.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form29.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form29.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:35:10.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form16.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form16.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form16.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form16.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form16.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:35:26.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form16.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form16.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form16.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form16.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form16.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:35:24.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form23.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form23.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form23.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form23.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form23.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:35:00.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Form20.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form20.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form20.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form20.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form20.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:34:49.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Form18.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form18.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form18.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form18.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form18.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:34:45.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form21.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form21.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form21.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form21.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form21.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:14.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Form9.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form9.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form9.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form9.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form9.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:33:50.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Apply.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Apply.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Apply.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Apply.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Apply.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:21:36.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Apply.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Apply.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Apply.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Apply.cs",
+              "RelativeToolTip": "Admission_Orbit\\Apply.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAASwFcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:21:37.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SortByDist.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByDist.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\SortByDist.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByDist.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\SortByDist.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:26:55.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SortByDist.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByDist.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\SortByDist.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByDist.cs",
+              "RelativeToolTip": "Admission_Orbit\\SortByDist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:26:57.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form8.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form8.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form8.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form8.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form8.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:18:12.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Form8.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form8.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form8.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form8.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form8.cs",
+              "ViewState": "AgIAAD0BAAAAAAAAAAAMwAgBAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:18:13.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SortByAdd.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByAdd.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\SortByAdd.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByAdd.cs",
+              "RelativeToolTip": "Admission_Orbit\\SortByAdd.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:26:27.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SortByDeadline.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByDeadline.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\SortByDeadline.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByDeadline.cs",
+              "RelativeToolTip": "Admission_Orbit\\SortByDeadline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:26:42.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SortByDeadline.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByDeadline.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\SortByDeadline.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByDeadline.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\SortByDeadline.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:26:41.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\UserSession.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\UserSession.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\UserSession.cs",
+              "RelativeToolTip": "Admission_Orbit\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:27:05.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SortByAdd.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByAdd.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\SortByAdd.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\SortByAdd.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\SortByAdd.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:26:25.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Rajshahi.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Rajshahi.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Rajshahi.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Rajshahi.cs",
+              "RelativeToolTip": "Admission_Orbit\\Rajshahi.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAASwBoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:26:17.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Rajshahi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Rajshahi.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Rajshahi.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Rajshahi.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Rajshahi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:26:16.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Mist.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Mist.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Mist.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Mist.cs",
+              "RelativeToolTip": "Admission_Orbit\\Mist.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAASwBoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:59.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Mist.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Mist.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Mist.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Mist.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Mist.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:58.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "JU.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\JU.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\JU.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\JU.cs",
+              "RelativeToolTip": "Admission_Orbit\\JU.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:45.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "JU.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\JU.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\JU.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\JU.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\JU.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:44.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Gst.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Gst.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Gst.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Gst.cs",
+              "RelativeToolTip": "Admission_Orbit\\Gst.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAASwBsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:30.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Gst.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Gst.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Gst.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Gst.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Gst.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:29.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Form21.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form21.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form21.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form21.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form21.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:15.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Form11.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form11.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form11.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form11.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form11.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAASwBcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:07.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Form11.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form11.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form11.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form11.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form11.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:06.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Form12.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form12.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form12.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form12.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form12.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:02.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Form12.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form12.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form12.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form12.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form12.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:25:00.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Form10.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form10.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form10.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form10.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form10.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:24:54.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Form10.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form10.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form10.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form10.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form10.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:24:52.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form1.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form1.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form1.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form1.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAASwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:24:49.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form1.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form1.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form1.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:24:47.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "EmailHelper.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\EmailHelper.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\EmailHelper.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\EmailHelper.cs",
+              "RelativeToolTip": "Admission_Orbit\\EmailHelper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:24:43.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AddPrivateUni.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AddPrivateUni.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AddPrivateUni.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AddPrivateUni.cs",
+              "RelativeToolTip": "Admission_Orbit\\AddPrivateUni.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwCUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:23:50.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DU.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\DU.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\DU.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\DU.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\DU.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:20:59.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DU.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\DU.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\DU.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\DU.cs",
+              "RelativeToolTip": "Admission_Orbit\\DU.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAASwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:21:00.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "EditPublic.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\EditPublic.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\EditPublic.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\EditPublic.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\EditPublic.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:21:12.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "EditPublic.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\EditPublic.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\EditPublic.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\EditPublic.cs",
+              "RelativeToolTip": "Admission_Orbit\\EditPublic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:21:13.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AddPrivateUni.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AddPrivateUni.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AddPrivateUni.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AddPrivateUni.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\AddPrivateUni.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:23:48.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "AddUni.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AddUni.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AddUni.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AddUni.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\AddUni.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:23:33.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AdminDelete.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminDelete.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminDelete.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminDelete.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\AdminDelete.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:23:08.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AdminPrivateDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateDashboard.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPrivateDashboard.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateDashboard.cs",
+              "RelativeToolTip": "Admission_Orbit\\AdminPrivateDashboard.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAASwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:58.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "AdminPrivateDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateDashboard.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPrivateDashboard.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateDashboard.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\AdminPrivateDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:57.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "AdminPrivateDelete.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateDelete.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPrivateDelete.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateDelete.cs",
+              "RelativeToolTip": "Admission_Orbit\\AdminPrivateDelete.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAASwBUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:48.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AdminPrivateDelete.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateDelete.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPrivateDelete.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateDelete.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\AdminPrivateDelete.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:47.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "AdminPrivateModify.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateModify.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPrivateModify.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateModify.cs",
+              "RelativeToolTip": "Admission_Orbit\\AdminPrivateModify.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAASwBYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:35.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "AdminPrivateModify.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateModify.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPrivateModify.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateModify.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\AdminPrivateModify.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:34.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "AdminPrivateView.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateView.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPrivateView.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateView.cs",
+              "RelativeToolTip": "Admission_Orbit\\AdminPrivateView.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAASwBUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:19.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "AdminPrivateView.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateView.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPrivateView.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPrivateView.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\AdminPrivateView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:18.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "AdminPublic.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPublic.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPublic.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPublic.cs",
+              "RelativeToolTip": "Admission_Orbit\\AdminPublic.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAASwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:10.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "AdminPublic.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPublic.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPublic.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPublic.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\AdminPublic.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:09.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AdminPublicPrivate.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPublicPrivate.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AdminPublicPrivate.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AdminPublicPrivate.cs",
+              "RelativeToolTip": "Admission_Orbit\\AdminPublicPrivate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:22:05.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "AllInfo.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AllInfo.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AllInfo.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AllInfo.cs",
+              "RelativeToolTip": "Admission_Orbit\\AllInfo.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwBUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:21:49.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "AllInfo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AllInfo.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\AllInfo.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\AllInfo.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\AllInfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:21:47.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "DeleteUserAccount.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\DeleteUserAccount.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\DeleteUserAccount.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\DeleteUserAccount.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\DeleteUserAccount.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:20:43.294Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "CU.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\CU.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\CU.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\CU.cs",
+              "RelativeToolTip": "Admission_Orbit\\CU.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:20:29.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "CU.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\CU.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\CU.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\CU.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\CU.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:20:28.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "CKRUET.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\CKRUET.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\CKRUET.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\CKRUET.cs",
+              "RelativeToolTip": "Admission_Orbit\\CKRUET.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:19:32.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CKRUET.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\CKRUET.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\CKRUET.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\CKRUET.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\CKRUET.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:19:31.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Bup.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Bup.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Bup.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Bup.cs",
+              "RelativeToolTip": "Admission_Orbit\\Bup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:19:10.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Bup.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Bup.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Bup.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Bup.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Bup.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:19:07.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Buet.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Buet.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Buet.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Buet.cs",
+              "RelativeToolTip": "Admission_Orbit\\Buet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:18:43.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Buet.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Buet.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Buet.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Buet.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Buet.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:18:41.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Form7.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form7.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form7.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form7.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form7.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAASwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:18:03.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Form7.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form7.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form7.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form7.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form7.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:18:00.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form6.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form6.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form6.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form6.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:17:26.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Form6.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form6.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form6.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form6.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:17:24.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form5.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form5.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form5.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form5.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:17:04.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Form5.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form5.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form5.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form5.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:17:02.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form4.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form4.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form4.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form4.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAD4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:16:43.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form4.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form4.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form4.cs [Design]",
+              "RelativeToolTip": "Admission_Orbit\\Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:16:41.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form3.cs",
+              "RelativeDocumentMoniker": "Admission_Orbit\\Form3.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\Admission_Orbit 2\\Admission_Orbit\\Admission_Orbit\\Form3.cs",
+              "RelativeToolTip": "Admission_Orbit\\Form3.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAASwBgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:13:54.682Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

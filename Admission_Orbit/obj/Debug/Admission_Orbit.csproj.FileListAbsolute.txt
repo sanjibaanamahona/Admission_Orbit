@@ -1,0 +1,157 @@
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\bin\Debug\Admission_Orbit.exe.config
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\bin\Debug\Admission_Orbit.exe
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\bin\Debug\Admission_Orbit.pdb
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.csproj.AssemblyReference.cache
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form1.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form2.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form3.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form4.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Properties.Resources.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.csproj.GenerateResource.cache
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.csproj.CoreCompileInputs.cache
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.exe
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.pdb
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form5.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form6.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form7.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form8.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form9.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form10.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form11.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form12.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form13.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form14.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form15.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form16.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form17.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form18.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form20.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form21.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form22.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form23.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form24.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form25.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form26.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form27.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form28.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form29.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form30.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form31.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form32.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form33.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form34.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form35.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form36.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form37.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form38.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form39.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form40.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form19.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Apply.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Buet.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Bup.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.CKRUET.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.CU.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.DU.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form41.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form42.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form43.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Gst.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.JU.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Mist.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Rajshahi.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.SortByDist.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.publicPrivate.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.SortByAdd.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPublic.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPublicPrivate.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AddUni.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminDelete.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AllInfo.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.EditPublic.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AddPrivateUni.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPrivateView.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPrivateDashboard.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPrivateDelete.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPrivateModify.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.DeleteUserAccount.resources
+C:\Users\sayem\source\repos\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.SortByDeadline.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\bin\Debug\Admission_Orbit.exe.config
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\bin\Debug\Admission_Orbit.exe
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\bin\Debug\Admission_Orbit.pdb
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.exe.config
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AddPrivateUni.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AddUni.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminDelete.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPrivateDashboard.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPrivateDelete.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPrivateModify.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPrivateView.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPublic.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AdminPublicPrivate.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.AllInfo.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Apply.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Buet.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Bup.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.CKRUET.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.CU.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.DeleteUserAccount.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.DU.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.EditPublic.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form1.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form10.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form11.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form12.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form13.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form14.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form15.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form16.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form17.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form18.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form19.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form2.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form20.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form21.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form22.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form23.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form24.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form25.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form26.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form27.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form28.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form29.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form3.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form30.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form31.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form32.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form33.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form34.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form35.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form36.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form37.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form38.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form39.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form4.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form40.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form41.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form42.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form43.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form5.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form6.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form7.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form8.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Form9.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Gst.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.JU.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Mist.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Properties.Resources.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.publicPrivate.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.Rajshahi.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.SortByAdd.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.SortByDeadline.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.SortByDist.resources
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.csproj.GenerateResource.cache
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.exe
+C:\Users\LENOVO\Downloads\Admission_Orbit 2\Admission_Orbit\Admission_Orbit\obj\Debug\Admission_Orbit.pdb
